@@ -22,9 +22,9 @@ TCP/IP
 ## Project Structure
 
 tcp-socket/
-├── server.py
-├── client.py
-└── README.md
+ server.py
+ client.py
+ README.md
 
 ## How It Works
 
@@ -44,7 +44,7 @@ Requirements
 
 Python 3.x
 
-Running the Server
+## Running the Server
 
 Open a terminal and execute:
 
