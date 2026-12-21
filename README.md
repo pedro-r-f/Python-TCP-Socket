@@ -1,7 +1,7 @@
 # Python-TCP-Socket
 A simple client-server application built with Python using TCP sockets. This project explores the fundamentals of network communication, allowing a client to connect to a server and exchange messages.
 
-#Features
+## Features
 
 TCP client-server communication.
 
@@ -11,7 +11,7 @@ Message transmission between client and server.
 
 Basic connection handling.
 
-#Technologies
+## Technologies
 
 Python 3
 
@@ -19,14 +19,14 @@ Socket Programming
 
 TCP/IP
 
-#Project Structure
+## Project Structure
 
 tcp-socket/
 ├── server.py
 ├── client.py
 └── README.md
 
-#How It Works
+## How It Works
 
 The application follows a client-server architecture:
 
@@ -38,7 +38,7 @@ The client creates a socket and connects to the server.
 
 After establishing the connection, both sides can exchange messages.
 
-#Getting Started
+## Getting Started
 
 Requirements
 
@@ -58,7 +58,7 @@ python client.py
 
 Make sure the server is running before starting the client.
 
-#Learning Objectives
+## Learning Objectives
 
 This project was developed to practice fundamental networking concepts, including:
 
