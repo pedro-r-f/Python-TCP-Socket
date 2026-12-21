@@ -22,9 +22,9 @@ TCP/IP
 ## Project Structure
 
 tcp-socket/
- server.py
- client.py
- README.md
+-> client.py
+-> server.py
+-> README.md
 
 ## How It Works
 
